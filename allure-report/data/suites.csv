@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13327","Booking page footer link validation","chromium","2025-12-18","passed","2025-12-18","","FooterLinkTest.spec.ts","",""
+"","32128","Two way Booking page flow validation","chromium","2025-12-18","passed","2025-12-18","","twoWayRideBookingTest.spec.ts","",""
+"","28352","Booking flow validation","chromium","2025-12-18","passed","2025-12-18","","BookingPageTest.spec.ts","",""

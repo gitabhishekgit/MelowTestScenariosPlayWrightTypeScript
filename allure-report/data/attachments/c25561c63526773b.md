@@ -1,0 +1,294 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Facebook" [ref=e8] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=e9]
+        - listitem [ref=e10]:
+          - link "Google pulse" [ref=e11] [cursor=pointer]:
+            - /url: "#"
+            - img "Google pulse" [ref=e12]
+        - listitem [ref=e13]:
+          - link "Tumbler" [ref=e14] [cursor=pointer]:
+            - /url: "#"
+            - img "Tumbler" [ref=e15]
+        - listitem [ref=e16]:
+          - link "dribbler" [ref=e17] [cursor=pointer]:
+            - /url: "#"
+            - img "dribbler" [ref=e18]
+        - listitem [ref=e19]:
+          - link "Twitter" [ref=e20] [cursor=pointer]:
+            - /url: "#"
+            - img "Twitter" [ref=e21]
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "phone +91 82484 56661" [ref=e25] [cursor=pointer]:
+            - /url: tel:+91 8248456661
+            - img "phone" [ref=e26]
+            - text: +91 82484 56661
+        - listitem [ref=e27]:
+          - text: "|"
+          - link "Sign In" [ref=e28] [cursor=pointer]:
+            - /url: https://droptaxie.in/Users
+    - navigation [ref=e29]:
+      - generic [ref=e30]:
+        - link "Droptaxie" [ref=e32] [cursor=pointer]:
+          - /url: https://droptaxie.in/
+          - img "Droptaxie" [ref=e33]
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link "Home" [ref=e37] [cursor=pointer]:
+              - /url: https://droptaxie.in/
+          - listitem [ref=e38]:
+            - link "About us" [ref=e39] [cursor=pointer]:
+              - /url: https://droptaxie.in/about
+          - listitem [ref=e40]:
+            - link "Ride Facilities" [ref=e41] [cursor=pointer]:
+              - /url: https://droptaxie.in/ridefacilities
+          - listitem [ref=e42]:
+            - link "Support" [ref=e43] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e44]:
+            - link "Contact us" [ref=e45] [cursor=pointer]:
+              - /url: https://droptaxie.in/Pages/contact
+    - generic [ref=e48]:
+      - heading "Booking Form" [level=2] [ref=e50]
+      - navigation "breadcrumb" [ref=e52]:
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "Home" [ref=e55] [cursor=pointer]:
+              - /url: https://droptaxie.in/
+          - listitem [ref=e56]: / Booking Form
+    - generic [ref=e59]:
+      - generic [ref=e61]:
+        - heading "Booking Summary" [level=4] [ref=e62]
+        - table [ref=e63]:
+          - rowgroup [ref=e64]:
+            - 'row "Journey Type: oneway" [ref=e65]':
+              - cell "Journey Type:" [ref=e66]
+              - cell "oneway" [ref=e67]:
+                - strong [ref=e68]: oneway
+            - 'row "Cab Type: Swift Dzire / Tata zest /Ford Aspire or Similar" [ref=e69]':
+              - cell "Cab Type:" [ref=e70]
+              - cell "Swift Dzire / Tata zest /Ford Aspire or Similar" [ref=e71]:
+                - strong [ref=e72]: Swift Dzire / Tata zest /Ford Aspire or Similar
+            - 'row "From: Rathinam College Of Arts And Science Pollachi Main Road Kpm Nagar Eachanari Tamil Nadu" [ref=e73]':
+              - cell "From:" [ref=e74]
+              - cell "Rathinam College Of Arts And Science Pollachi Main Road Kpm Nagar Eachanari Tamil Nadu" [ref=e75]:
+                - strong [ref=e76]: Rathinam College Of Arts And Science Pollachi Main Road Kpm Nagar Eachanari Tamil Nadu
+            - 'row "To: Gaya Bihar" [ref=e77]':
+              - cell "To:" [ref=e78]
+              - cell "Gaya Bihar" [ref=e79]:
+                - strong [ref=e80]: Gaya Bihar
+            - 'row "Pickup Date: 25-12-2025" [ref=e81]':
+              - cell "Pickup Date:" [ref=e82]
+              - cell "25-12-2025" [ref=e83]:
+                - strong [ref=e84]: 25-12-2025
+            - 'row "Fare( Inculding Driver Beta): 33486" [ref=e85]':
+              - cell "Fare( Inculding Driver Beta):" [ref=e86]
+              - cell "33486" [ref=e87]:
+                - strong [ref=e88]: "33486"
+            - 'row "Tax(5%): 1674" [ref=e89]':
+              - cell "Tax(5%):" [ref=e90]
+              - cell "1674" [ref=e91]:
+                - strong [ref=e92]: "1674"
+            - 'row "Total Fare: 35160" [ref=e93]':
+              - cell "Total Fare:" [ref=e94]
+              - cell "35160" [ref=e95]:
+                - strong [ref=e96]: "35160"
+            - 'row "Distance: 2436 kms" [ref=e97]':
+              - cell "Distance:" [ref=e98]
+              - cell "2436 kms" [ref=e99]:
+                - strong [ref=e100]: 2436 kms
+            - 'row "Extra Kilometers Charges: Rs. 13/KMs" [ref=e101]':
+              - cell "Extra Kilometers Charges:" [ref=e102]
+              - cell "Rs. 13/KMs" [ref=e103]:
+                - strong [ref=e104]: Rs. 13/KMs
+      - generic [ref=e106]:
+        - heading "Make your booking" [level=5] [ref=e107]
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - generic [ref=e112]:
+                - paragraph [ref=e113]: "Name :"
+                - textbox "Name" [ref=e114]: Abhishek
+              - generic [ref=e116]:
+                - paragraph [ref=e117]: "Email :"
+                - textbox "Email" [ref=e118]: Abvhi@gmail.com
+            - generic [ref=e119]:
+              - generic [ref=e121]:
+                - paragraph [ref=e122]: "Mobile :"
+                - textbox "Mobile" [ref=e123]: "8765423221"
+              - generic [ref=e125]:
+                - paragraph [ref=e126]: "Pickup Address :"
+                - textbox "Enter Pickup Address" [ref=e127]: 2nd vanila St, mountain
+            - generic [ref=e128]:
+              - generic [ref=e130]:
+                - paragraph [ref=e131]: "Pickup Time :"
+                - textbox "Enter Pickup Time" [ref=e132]
+              - generic [ref=e134]:
+                - paragraph [ref=e135]: Have coupon?
+                - generic [ref=e136]:
+                  - textbox "Coupon code" [ref=e137]
+                  - button "Check" [ref=e139] [cursor=pointer]
+              - generic [ref=e141]:
+                - paragraph [ref=e142]: "select payment method :"
+                - generic [ref=e143] [cursor=pointer]:
+                  - text: Pay To Driver
+                  - radio "Pay To Driver" [checked] [ref=e144]
+                - generic [ref=e146] [cursor=pointer]:
+                  - text: Pay 15% advance
+                  - radio "Pay 15% advance" [ref=e147]
+                - generic [ref=e149] [cursor=pointer]:
+                  - text: Pay Full Amount
+                  - radio "Pay Full Amount" [ref=e150]
+          - button "Confirm Booking" [ref=e153] [cursor=pointer]: Confirm Booking
+          - generic [ref=e154]:
+            - 'heading "Gpay No : +91 8248456661" [level=6] [ref=e155]'
+            - paragraph [ref=e157]:
+              - checkbox "I understand and agree with the Terms of Service and Cancellation" [checked] [ref=e158]
+              - text: I understand and agree with the
+              - link "Terms" [ref=e159] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/terms
+              - text: of Service and Cancellation
+            - list [ref=e160]:
+              - listitem [ref=e161]: No Driver Batta
+              - listitem [ref=e162]: Excluding - Hills, Tollgate, Permit Charges Applicable
+            - paragraph [ref=e163]: "Please Check the terms and condition: Our customer representative will check the vehicle availability and contact you for current (Today/Tomorrow). For advance booking driver details will share one day before your travel date Thank You For Choosing Taximo For any futher queries check our website: Taximo tariff"
+    - generic [ref=e164]:
+      - generic [ref=e168]:
+        - generic [ref=e171]: Quick Contact
+        - generic [ref=e173]:
+          - heading "CONTACT INFO" [level=4] [ref=e174]
+          - paragraph [ref=e175]:
+            - img [ref=e176]
+            - text: +91 82484 56661
+          - paragraph [ref=e177]:
+            - img [ref=e178]
+            - text: onedroptaxi@gmail.com
+          - list [ref=e179]:
+            - listitem [ref=e180]:
+              - link "Notices" [ref=e181] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e182]:
+              - link "Terms & Conditions" [ref=e183] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/terms
+            - listitem [ref=e184]:
+              - link "Privacy Policy" [ref=e185] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/privacy
+            - listitem [ref=e186]:
+              - link "Contact Us" [ref=e187] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/contact
+        - generic [ref=e189]:
+          - heading "Cabs in Tamilnadu" [level=4] [ref=e190]
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - link "Chennai to Coimbatore Outstation Cabs" [ref=e193] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Coimbatore-India
+            - listitem [ref=e194]:
+              - link "Chennai to Madurai Outstation Cabs" [ref=e195] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Madurai-India
+            - listitem [ref=e196]:
+              - link "Chennai to Tiruchy Outstation Cabs" [ref=e197] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Tiruchy-India
+            - listitem [ref=e198]:
+              - link "Chennai to Vellore Outstation Cabs" [ref=e199] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Vellore-India
+            - listitem [ref=e200]:
+              - link "Chennai to Mahabalipuram Outstation Cabs" [ref=e201] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Mahabalipuram-India
+            - listitem [ref=e202]:
+              - link "Chennai to Pondicherry Outstation Cabs" [ref=e203] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Chennai-India/Pondicherry-India
+        - generic [ref=e205]:
+          - heading [level=4] [ref=e206]
+          - list [ref=e207]:
+            - listitem [ref=e208]:
+              - link "Trichy to Pondicherry Outstation Cabs" [ref=e209] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Pondicherry-Puducherry-India
+            - listitem [ref=e210]:
+              - link "Trichy to Madurai Outstation Cabs" [ref=e211] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Madurai-India
+            - listitem [ref=e212]:
+              - link "Trichy to Coimbatore Outstation Cabs" [ref=e213] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Coimbatore-India
+            - listitem [ref=e214]:
+              - link "Trichy to Chennai Outstation Cabs" [ref=e215] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Chennai-India
+            - listitem [ref=e216]:
+              - link "Trichy to Vellore Outstation Cabs" [ref=e217] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Vellore-Tamil-Nadu-India
+            - listitem [ref=e218]:
+              - link "Trichy to Tirupati Outstation Cabs" [ref=e219] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Trichy-India/Tirupati-India
+        - generic [ref=e221]:
+          - heading [level=4] [ref=e222]
+          - list [ref=e223]:
+            - listitem [ref=e224]:
+              - link "Madurai to Chennai Outstation Cabs" [ref=e225] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Madurai-India/Chennai-India
+            - listitem [ref=e226]:
+              - link "Madurai to Pondicherry Outstation Cabs" [ref=e227] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Madurai-India/Pondicherry-India
+            - listitem [ref=e228]:
+              - link "Coimbatore to Chennai Outstation Cabs" [ref=e229] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Coimbatore-India/Chennai-India
+            - listitem [ref=e230]:
+              - link "Coimbatore to Madurai Outstation Cabs" [ref=e231] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Coimbatore-India/Madurai-India
+            - listitem [ref=e232]:
+              - link "Pondicherry to Chennai Outstation Cabs" [ref=e233] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Pondicherry-India/Chennai-India
+            - listitem [ref=e234]:
+              - link "Pondicherry to Coimbatore Outstation Cabs" [ref=e235] [cursor=pointer]:
+                - /url: https://droptaxie.in/Pages/fromtolocation/Pondicherry-India/Coimbatore-Indiaa
+        - generic [ref=e237]:
+          - generic [ref=e238]: Social Media
+          - link "" [ref=e239] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e240]: 
+          - link "" [ref=e241] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e242]: 
+          - link "" [ref=e243] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e244]: 
+          - link "" [ref=e245] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e246]: 
+          - link "" [ref=e247] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e248]: 
+      - paragraph [ref=e252]: © 2021 Taximo India Private Limited. All Right Reserved.
+  - generic [active] [ref=e254]:
+    - generic [ref=e255]:
+      - generic [ref=e256] [cursor=pointer]: "2"
+      - generic [ref=e257]: ":"
+      - generic [ref=e258] [cursor=pointer]: "17"
+      - generic [ref=e259]: PM
+    - generic [ref=e260]:
+      - generic [ref=e261]:
+        - generic [ref=e262] [cursor=pointer]: AM
+        - generic [ref=e263] [cursor=pointer]: PM
+        - generic [ref=e265]:
+          - generic [ref=e267] [cursor=pointer]: "1"
+          - generic [ref=e269] [cursor=pointer]: "2"
+          - generic [ref=e271] [cursor=pointer]: "3"
+          - generic [ref=e273] [cursor=pointer]: "4"
+          - generic [ref=e275] [cursor=pointer]: "5"
+          - generic [ref=e277] [cursor=pointer]: "6"
+          - generic [ref=e279] [cursor=pointer]: "7"
+          - generic [ref=e281] [cursor=pointer]: "8"
+          - generic [ref=e283] [cursor=pointer]: "9"
+          - generic [ref=e285] [cursor=pointer]: "10"
+          - generic [ref=e287] [cursor=pointer]: "11"
+          - generic [ref=e289] [cursor=pointer]: "12"
+      - generic [ref=e290]:
+        - generic [ref=e291] [cursor=pointer]: Cancel
+        - generic [ref=e292] [cursor=pointer]: Ok
+```

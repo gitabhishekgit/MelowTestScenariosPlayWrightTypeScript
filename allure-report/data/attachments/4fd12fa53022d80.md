@@ -1,0 +1,116 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "Facebook" [ref=e8] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=e9]
+      - listitem [ref=e10]:
+        - link "Google pulse" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+          - img "Google pulse" [ref=e12]
+      - listitem [ref=e13]:
+        - link "Tumbler" [ref=e14] [cursor=pointer]:
+          - /url: "#"
+          - img "Tumbler" [ref=e15]
+      - listitem [ref=e16]:
+        - link "dribbler" [ref=e17] [cursor=pointer]:
+          - /url: "#"
+          - img "dribbler" [ref=e18]
+      - listitem [ref=e19]:
+        - link "Twitter" [ref=e20] [cursor=pointer]:
+          - /url: "#"
+          - img "Twitter" [ref=e21]
+    - list [ref=e23]:
+      - listitem [ref=e24]:
+        - link "phone +91 82484 56661" [ref=e25] [cursor=pointer]:
+          - /url: tel:+91 8248456661
+          - img "phone" [ref=e26]
+          - text: +91 82484 56661
+      - listitem [ref=e27]:
+        - text: "|"
+        - link "Sign In" [ref=e28] [cursor=pointer]:
+          - /url: https://droptaxie.in/Users
+  - navigation [ref=e29]:
+    - generic [ref=e30]:
+      - link "Droptaxie" [ref=e32] [cursor=pointer]:
+        - /url: https://droptaxie.in/
+        - img "Droptaxie" [ref=e33]
+      - list [ref=e35]:
+        - listitem [ref=e36]:
+          - link "Home" [ref=e37] [cursor=pointer]:
+            - /url: https://droptaxie.in/
+        - listitem [ref=e38]:
+          - link "About us" [ref=e39] [cursor=pointer]:
+            - /url: https://droptaxie.in/about
+        - listitem [ref=e40]:
+          - link "Ride Facilities" [ref=e41] [cursor=pointer]:
+            - /url: https://droptaxie.in/ridefacilities
+        - listitem [ref=e42]:
+          - link "Support" [ref=e43] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e44]:
+          - link "Contact us" [ref=e45] [cursor=pointer]:
+            - /url: https://droptaxie.in/Pages/contact
+  - heading "Select Information" [level=2] [ref=e51]
+  - generic [ref=e54]:
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - img
+      - generic [ref=e58]: Rs. 58042
+      - generic [ref=e59]:
+        - heading "Swift Dzire / Tata zest /Ford Aspire or Similar" [level=3] [ref=e60]
+        - paragraph [ref=e61]: twoway
+        - paragraph [ref=e62]:
+          - text: "Distance:"
+          - strong [ref=e63]: 4434 kms
+        - paragraph [ref=e64]: Extra Toll at actuals + Extra Permit charges applicable.
+      - button "Book Now" [ref=e67] [cursor=pointer]:
+        - text: Book
+        - text: Now
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - img
+      - generic [ref=e72]: Rs. 62526
+      - generic [ref=e73]:
+        - heading "Etios/Dzire / or Similar" [level=3] [ref=e74]
+        - paragraph [ref=e75]: twoway
+        - paragraph [ref=e76]:
+          - text: "Distance:"
+          - strong [ref=e77]: 4434 kms
+        - paragraph [ref=e78]: Extra Toll at actuals + Extra Permit charges applicable.
+      - button "Book Now" [ref=e81] [cursor=pointer]:
+        - text: Book
+        - text: Now
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - img
+      - generic [ref=e86]: Rs. 80262
+      - generic [ref=e87]:
+        - heading "Ertiga//Mahindra Xylo / Renault Lodgy/ Kia Carens/ Innova /or Similar" [level=3] [ref=e88]
+        - paragraph [ref=e89]: twoway
+        - paragraph [ref=e90]:
+          - text: "Distance:"
+          - strong [ref=e91]: 4434 kms
+        - paragraph [ref=e92]: Extra Toll at actuals + Extra Permit charges applicable.
+      - button "Book Now" [ref=e95] [cursor=pointer]:
+        - text: Book
+        - text: Now
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - img
+      - generic [ref=e100]: Rs. 84646
+      - generic [ref=e101]:
+        - heading "Innova / Ertiga/ Or Similer" [level=3] [ref=e102]
+        - paragraph [ref=e103]: twoway
+        - paragraph [ref=e104]:
+          - text: "Distance:"
+          - strong [ref=e105]: 4434 kms
+        - paragraph [ref=e106]: Extra Toll at actuals + Extra Permit charges applicable.
+      - button "Book Now" [ref=e109] [cursor=pointer]:
+        - text: Book
+        - text: Now
+```
